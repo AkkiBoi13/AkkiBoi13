@@ -15,11 +15,11 @@
 #### ⚡ Right now
 
 <!-- live:start -->
-☉ &nbsp;The solar wind is reaching Earth at **375 km/s**, the Kp index is **1.0** (a quiet magnetosphere), and the 10.7 cm flux is **86 sfu** (a fairly calm Sun).
+☉ &nbsp;The solar wind is reaching Earth at **412 km/s**, the Kp index is **2.0** (a quiet magnetosphere), and the 10.7 cm flux is **84 sfu** (a fairly calm Sun).
 
 ν &nbsp;[Beatrixe v0.1.8](https://github.com/AkkiBoi13/Beatrixe/releases/tag/v0.1.8) came out on 29 November 2026 and its files have been downloaded **9** times.
 
-<sub>Updated 23:57 IST, 19 Dec 2026. Data: NOAA SWPC and GitHub.</sub>
+<sub>Updated 03:40 IST, 20 Dec 2026. Data: NOAA SWPC and GitHub.</sub>
 <!-- live:end -->
 
 #### 🧰 Skills
